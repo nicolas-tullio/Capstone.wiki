@@ -1,0 +1,3 @@
+# Week 8
+
+This week focused on config of our domain controllers. We are still looking into the possibility of having our DCs physically separated, one at GEN and one at LC. That being said it may prove to be more difficult than anticipated. Specifically trying to navigate out and around the Leahy Center network may cause problems we are not at liberty to solve. Fortunately having both servers at GEN is not the worst thing in the world as there is plenty of space to house them both.
