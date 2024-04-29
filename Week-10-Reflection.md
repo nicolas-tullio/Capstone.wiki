@@ -1,0 +1,3 @@
+# Week 10
+
+Not much progress on my end this week rarely due to outside factors. Our cross-site config seems to be becoming rather challenging to accomplish, may have to move fully on-site. That being said I have enjoyed seeing our brand new infrastructure grow and develop using the skills we have learned and are continuing to make use of. I did some rough VLAN planning consisting of segmented networks for various purposes (Member, Staff, Device).
