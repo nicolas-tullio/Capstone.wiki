@@ -1,0 +1,3 @@
+# Week 9
+
+This week had various steps forward. Miles continued his work on testnet and the team took a look at LC's account creation script. It's a mess... That being said its a start. Max managed to finally get our hardware installed, one server at LC and one at GEN (still working out cross-site kinks). Definitely a helpful next step in our process. I took this week to study Generator's (sparse) Unifi network config. I have a Unifi system for my home network so I was excited to take a stab at a production environment in a way in which I already knew. Work on VLANs coming soon. 
