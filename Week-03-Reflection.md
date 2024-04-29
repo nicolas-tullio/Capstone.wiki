@@ -1,0 +1,3 @@
+# Week 3
+
+This past week was quite chaotic. We encountered several significant issues at the Leahy Center, which greatly disrupted our productivity. Moving forward, we’ve established a consistent meeting time of Thursdays from 1 pm to 4 pm to focus exclusively on capstone work. Max has started reaching out to Mason at Generator to upgrade their UDM firewall. During our meeting this week we compiled a comprehensive list of upcoming tasks to aid in our progress.
